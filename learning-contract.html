@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Contract</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --text-color: #2d3436;
+            --accent-color: #0984e3;
+            --card-bg: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.08);
+            --radius: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-top: 2rem;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2c3e50;
+            position: relative;
+            display: inline-block;
+        }
+
+        h1::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .contract-section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .contract-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #636e72;
+            border-bottom: 1px solid #dfe6e9;
+            padding-bottom: 0.5rem;
+        }
+
+        p {
+            font-weight: 300;
+            text-align: justify;
+        }
+
+        footer {
+            text-align: right;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 2px dashed #b2bec3;
+        }
+
+        .signature-block {
+            display: inline-block;
+            text-align: center;
+        }
+
+        .signed-by {
+            font-size: 0.9rem;
+            color: #636e72;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            footer {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Learning Contract</h1>
+        </header>
+
+        <main>
+            <section class="contract-section">
+                <h2>Expectations</h2>
+                <p>
+                    I expect this course to provide a comprehensive understanding of web development fundamentals, specifically focusing on responsive design and semantic HTML structure. I anticipate that the workload will be challenging but manageable, requiring consistent practice. Furthermore, I hope to gain practical skills that are directly applicable to real-world scenarios, allowing me to build professional-grade websites by the end of the term.
+                </p>
+            </section>
+
+            <section class="contract-section">
+                <h2>Motivations</h2>
+                <p>
+                    My primary motivation is the desire to create tangible digital products that can solve problems or entertain users. I am driven by the creativity involved in coding and the satisfaction of seeing lines of code turn into a visual interface. Additionally, the high demand for skilled web developers in the current job market serves as a strong incentive for me to master these technologies and secure a stable career path.
+                </p>
+            </section>
+
+            <section class="contract-section">
+                <h2>Contributions</h2>
+                <p>
+                    I commit to being an active participant in this learning environment. I will contribute by engaging in class discussions, helping peers debug their code when they are stuck, and sharing useful resources I discover during my self-study. I plan to maintain a positive attitude, submit all assignments on time, and ensure that the work I produce is of the highest quality possible, thereby raising the standard for the class.
+                </p>
+            </section>
+
+            <section class="contract-section">
+                <h2>Hindrances</h2>
+                <p>
+                    I recognize that time management may be a significant hindrance due to my other academic and personal commitments. Procrastination and the potential for burnout are challenges I must actively monitor. Additionally, technical difficulties or getting stuck on complex logic could slow down my progress, but I plan to mitigate this by setting aside dedicated study blocks and seeking help early when I encounter roadblocks.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="signature-block">
+                <div class="signed-by">Signed By</div>
+                <div class="signature">Sherwyne Tangalin</div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
